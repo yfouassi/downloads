@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.4/YDep-v1.2.4.apk",
-  "apkName": "YDep-v1.2.4.apk",
+  "version": "1.2.5",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.5/YDep-v1.2.5.apk",
+  "apkName": "YDep-v1.2.5.apk",
   "size": 59851236,
-  "notes": "- Liens vers les règles de confidentialité et les conditions d'utilisation dans À propos"
+  "notes": "- Détection automatique des mises à jour immédiate au lancement et à l'ouverture des Paramètres"
 }
