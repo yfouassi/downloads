@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.1/YDep-v1.2.1.apk",
-  "apkName": "YDep-v1.2.1.apk",
+  "version": "1.2.2",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.2/YDep-v1.2.2.apk",
+  "apkName": "YDep-v1.2.2.apk",
   "size": 59834500,
-  "notes": "- Export Excel simplifié (sans colonne Type, libellé Montant, sans lignes Dépense/Revenu sous le Total, et TOTAL agrandi)\n- Mise à jour automatique fiabilisée depuis yfouassi.github.io"
+  "notes": "- Correction de la déformation des boutons du widget lors du redimensionnement"
 }
