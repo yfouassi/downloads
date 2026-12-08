@@ -1,7 +1,7 @@
 {
-  "version": "1.2.7",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.7/YDep-v1.2.7.apk",
-  "apkName": "YDep-v1.2.7.apk",
+  "version": "1.2.8",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.8/YDep-v1.2.8.apk",
+  "apkName": "YDep-v1.2.8.apk",
   "size": 59897328,
-  "notes": "- Notification lors d'une nouvelle mise à jour et popup de téléchargement/installation au clic\n- Police arabe Sarmady Regular"
+  "notes": "- Réorganisation des boutons du menu FAB (Transfert en bas, Scanner au milieu, Dépense en haut)\n- Boutons Transfert et Nouveau portefeuille sans coupure sur l'écran Portefeuilles\n- Police arabe agrandie de +2 sp dans l'application et sur le widget"
 }
