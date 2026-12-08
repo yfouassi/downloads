@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.3/YDep-v1.2.3.apk",
-  "apkName": "YDep-v1.2.3.apk",
-  "size": 59850884,
-  "notes": "- Exploitation complète de l'espace du widget (4 gabarits responsives, affichage des 3 dernières transactions en mode haut, adaptation compacte et large)"
+  "version": "1.2.4",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.4/YDep-v1.2.4.apk",
+  "apkName": "YDep-v1.2.4.apk",
+  "size": 59851236,
+  "notes": "- Liens vers les règles de confidentialité et les conditions d'utilisation dans À propos"
 }
