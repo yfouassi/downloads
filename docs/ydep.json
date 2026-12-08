@@ -1,7 +1,7 @@
 {
-  "version": "1.2.8",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.8/YDep-v1.2.8.apk",
-  "apkName": "YDep-v1.2.8.apk",
+  "version": "1.2.9",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.9/YDep-v1.2.9.apk",
+  "apkName": "YDep-v1.2.9.apk",
   "size": 59897328,
-  "notes": "- Réorganisation des boutons du menu FAB (Transfert en bas, Scanner au milieu, Dépense en haut)\n- Boutons Transfert et Nouveau portefeuille sans coupure sur l'écran Portefeuilles\n- Police arabe agrandie de +2 sp dans l'application et sur le widget"
+  "notes": "- Police arabe agrandie (+4 sp au total) dans toute l'application, le widget et le menu de navigation"
 }
