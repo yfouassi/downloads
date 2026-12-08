@@ -1,7 +1,7 @@
 {
-  "version": "1.2.5",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.5/YDep-v1.2.5.apk",
-  "apkName": "YDep-v1.2.5.apk",
-  "size": 59851236,
-  "notes": "- Détection automatique des mises à jour immédiate au lancement et à l'ouverture des Paramètres"
+  "version": "1.2.6",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.6/YDep-v1.2.6.apk",
+  "apkName": "YDep-v1.2.6.apk",
+  "size": 59880108,
+  "notes": "- Police arabe Zain-Rounded\n- Boutons de photo de profil sans retour à la ligne\n- Menu FAB radial parfaitement centré et espacé\n- Nouvelle icône Dépenses et alignement équilibré sur le widget"
 }
