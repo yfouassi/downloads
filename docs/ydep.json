@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.2.0/YDep-v1.2.0.apk",
+  "apkName": "YDep-v1.2.0.apk",
+  "size": 59833984,
+  "notes": "- Option pour activer ou désactiver la gestion des revenus\n- Fond du widget en blanc cassé et correction de la transparence réelle\n- Optimisation des espaces dans le menu FAB\n- Possibilité d'ajouter une photo de profil\n- Nouvelle icône et logo sur le thème Dépenses"
+}
