@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yform-v1.2.0/YForm-v1.2.0.apk",
+  "apkName": "YForm-v1.2.0.apk",
+  "size": 8210007,
+  "sha256": "495f04350e2823d70afa286128df32566291451f50bcc54ac868a051c89359cf",
+  "notes": "- Photo de profil (Réglages > Profil)\n- Recherche et installation des mises à jour depuis yfouassi.github.io\n- Remplissage de vos propres PDF, avec détection automatique des zones à remplir\n- Cartes « Remplir » et « Créer » de même taille sur les petits écrans"
+}
