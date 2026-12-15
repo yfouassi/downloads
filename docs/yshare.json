@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.0/YShare-v1.0.0.apk",
+  "apkName": "YShare-v1.0.0.apk",
+  "size": 13605136,
+  "sha256": "49bb756acae01de75ac555e84a5af973b2523702987facac0e8488926ad2d941",
+  "notes": "- Première version\n- Envoi et réception de fichiers en réseau local (Android, Android TV, Google TV, Windows)\n- Mode invité par code QR\n- Français, arabe et anglais",
+  "windows": {
+    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.0/YShare-Setup-1.0.0.exe",
+    "name": "YShare-Setup-1.0.0.exe",
+    "size": 38745710,
+    "sha256": "cefba91aff281bbc87bf82f3b2dc341da948b88f9cfb8e118eed8f862fbc61d0"
+  }
+}
