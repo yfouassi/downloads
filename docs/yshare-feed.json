@@ -1,0 +1,14 @@
+{
+  "version": "1.0.5",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.5/YShare-v1.0.5.apk",
+  "apkName": "YShare-v1.0.5.apk",
+  "size": 13601092,
+  "sha256": "91ebf742a8083b5b514d5a3758c6a17715a9aa4bdba380744428bb199a9720db",
+  "notes": "- YShare ne se ferme plus quand une mise à jour est trouvée",
+  "windows": {
+    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.5/YShare-Setup-1.0.5.exe",
+    "name": "YShare-Setup-1.0.5.exe",
+    "size": 38747480,
+    "sha256": "9f38287df96e56ce454644731644da837422af6ab2f5bccd72ee54d4984b62f4"
+  }
+}

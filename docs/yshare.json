@@ -1,14 +1,15 @@
 {
-  "version": "1.0.4",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.4/YShare-v1.0.4.apk",
-  "apkName": "YShare-v1.0.4.apk",
-  "size": 13601072,
-  "sha256": "5f963efdfba818dfe232811114ce3f149d891ca93c31f00eb8673d2bf4de0d18",
-  "notes": "- Titre de l'écran de démarrage de nouveau lisible\n- Rappel 1.0.3 : options « Démarrer automatiquement » et « Démarrer avec Windows »",
+  "version": "1.0.0",
+  "_comment": "Frozen for YShare 1.0.0-1.0.4, whose update prompt crashes. Newer versions read yshare-feed.json. Install 1.0.5 from https://yfouassi.github.io/apps/yshare/",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.0/YShare-v1.0.0.apk",
+  "apkName": "YShare-v1.0.0.apk",
+  "size": 13605136,
+  "sha256": "49bb756acae01de75ac555e84a5af973b2523702987facac0e8488926ad2d941",
+  "notes": "",
   "windows": {
-    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.4/YShare-Setup-1.0.4.exe",
-    "name": "YShare-Setup-1.0.4.exe",
-    "size": 38749732,
-    "sha256": "56ca6bf285aa679750816dabc8d37b8720f717e266134bda0f6ab9fbf4428a0b"
+    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.0/YShare-Setup-1.0.0.exe",
+    "name": "YShare-Setup-1.0.0.exe",
+    "size": 38745710,
+    "sha256": "cefba91aff281bbc87bf82f3b2dc341da948b88f9cfb8e118eed8f862fbc61d0"
   }
 }
