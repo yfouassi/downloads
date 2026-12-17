@@ -1,14 +1,14 @@
 {
-  "version": "1.0.3",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.3/YShare-v1.0.3.apk",
-  "apkName": "YShare-v1.0.3.apk",
+  "version": "1.0.4",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.4/YShare-v1.0.4.apk",
+  "apkName": "YShare-v1.0.4.apk",
   "size": 13601072,
-  "sha256": "e09ad6c6c88e67d7d9c11665cf727624e74af7c1294e97b9fe745bfdce294863",
-  "notes": "- Nouvelle option « Démarrer automatiquement » (Android) et « Démarrer avec Windows »\n- YShare reste visible et reçoit des fichiers dès l'allumage",
+  "sha256": "5f963efdfba818dfe232811114ce3f149d891ca93c31f00eb8673d2bf4de0d18",
+  "notes": "- Titre de l'écran de démarrage de nouveau lisible\n- Rappel 1.0.3 : options « Démarrer automatiquement » et « Démarrer avec Windows »",
   "windows": {
-    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.3/YShare-Setup-1.0.3.exe",
-    "name": "YShare-Setup-1.0.3.exe",
-    "size": 38749025,
-    "sha256": "98fa1305ac730d8cd9f7ee72ebf5ba7cdabde114d064bba45c2983901df32830"
+    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.4/YShare-Setup-1.0.4.exe",
+    "name": "YShare-Setup-1.0.4.exe",
+    "size": 38749732,
+    "sha256": "56ca6bf285aa679750816dabc8d37b8720f717e266134bda0f6ab9fbf4428a0b"
   }
 }
