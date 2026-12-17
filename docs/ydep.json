@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.3.0/YDep-v1.3.0.apk",
-  "apkName": "YDep-v1.3.0.apk",
-  "size": 59914636,
-  "notes": "- Déplacement d'une ou plusieurs opérations vers un autre portefeuille (sélection multiple par appui long ou via le bouton dédié)"
+  "version": "1.3.1",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ydep-v1.3.1/YDep-v1.3.1.apk",
+  "apkName": "YDep-v1.3.1.apk",
+  "size": 59914612,
+  "notes": "- Barre d'actions de la sélection d'opérations maintenue sur une seule ligne"
 }
