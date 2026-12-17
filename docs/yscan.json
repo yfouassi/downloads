@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yscan-v1.2.0/YScan-v1.2.0.apk",
-  "apkName": "YScan-v1.2.0.apk",
-  "size": 4531658,
-  "sha256": "abbefa62c9f849e17613867f21b6cacc4fc76473f0cb55583e1958f9c8dedc02",
-  "notes": "- Fichiers nommés « Client - JJ-MM-AAAA », avec dossiers\n- Recherche dans le texte des documents\n- Verrouillage par empreinte, visage ou code\n- Import de PDF, corbeille de 30 jours\n- Mises à jour automatiques"
+  "version": "1.3.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yscan-v1.3.0/YScan-v1.3.0.apk",
+  "apkName": "YScan-v1.3.0.apk",
+  "size": 4548042,
+  "sha256": "429ab79c2a80b6536eafdcc3b796fa8464617ccf385b59f93a08206ba470fa08",
+  "notes": "- Le client et la date sont lus sur le document scanné\n- Le nom « Client - JJ-MM-AAAA » est proposé automatiquement, modifiable avant d'enregistrer"
 }
