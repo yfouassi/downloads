@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yscan-v1.4.0/YScan-v1.4.0.apk",
-  "apkName": "YScan-v1.4.0.apk",
-  "size": 4548042,
-  "sha256": "75e05fe049df5fddb41618f51249a8df81fda376b296f0ebd3cbc52fd38e596d",
-  "notes": "- Meilleure lecture du client et de la date écrits à la main\n- Correction des chiffres mal lus dans les dates\n- Un nom proche d'un client déjà connu reprend son orthographe"
+  "version": "1.5.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yscan-v1.5.0/YScan-v1.5.0.apk",
+  "apkName": "YScan-v1.5.0.apk",
+  "size": 4564426,
+  "sha256": "6b55af3c148f4596a8afcf1c41b153d9160eae6f178218db69d18b58f2373a42",
+  "notes": "- Les copies vont désormais dans Documents/YScan\n- Réglages → Dossier des copies : Documents, Téléchargements ou tout autre dossier"
 }
