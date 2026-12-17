@@ -1,14 +1,14 @@
 {
-  "version": "1.0.1",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.1/YShare-v1.0.1.apk",
-  "apkName": "YShare-v1.0.1.apk",
+  "version": "1.0.2",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.2/YShare-v1.0.2.apk",
+  "apkName": "YShare-v1.0.2.apk",
   "size": 13600380,
-  "sha256": "66a10211ccb0c86b4cc3b6a7db19f3bd5a2b1400fb907bb22017e98114605cb6",
-  "notes": "- Détection des appareils corrigée sous Windows (port réservé par Hyper-V/WSL)\n- Le partage depuis une autre app ouvre l'onglet Envoyer\n- Page invité corrigée sur téléphone\n- Barre d'état Android lisible\n- Nouvelle icône",
+  "sha256": "02217286e110f221328629c1c675ba5e6ce79fab48f3d87238970785a8e9cf82",
+  "notes": "- Les fichiers reçus sont nommés « Client - date - nom d'origine »",
   "windows": {
-    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.1/YShare-Setup-1.0.1.exe",
-    "name": "YShare-Setup-1.0.1.exe",
-    "size": 38741392,
-    "sha256": "4c56ae1f69178c1bc85a5bd1d05e1cac957924f084bbba0972d55b0be3551973"
+    "url": "https://github.com/yfouassi/downloads/releases/download/yshare-v1.0.2/YShare-Setup-1.0.2.exe",
+    "name": "YShare-Setup-1.0.2.exe",
+    "size": 38740536,
+    "sha256": "6101f960a0dfcf16035c3ff16d7a56c4cfad02c2b4468e4aefed1b021bb3997c"
   }
 }
