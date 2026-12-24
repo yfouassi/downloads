@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
+  "versionName": "1.1.1",
+  "versionCode": 3,
   "url": "https://yfouassi.github.io/apps/ynet/",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ynet-v1.1.0/YNet-v1.1.0.apk",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ynet-v1.1.1/YNet-v1.1.1.apk",
   "size": 9482417,
-  "sha256": "09f60f6027fd07b0a0a379373d6045809b00ce7537065c8adbde7929b9cd7202",
-  "notes": "Nouveau design clair et sombre, menu flottant et recherche dans les outils. Vos données sont conservées."
+  "sha256": "eb7241ed2aae74e197c1b0e2c9bab0f125968db07af2455b32eab1eb8b6b9497",
+  "notes": "Nouvelle animation quand on ferme une page. Vos données sont conservées."
 }
