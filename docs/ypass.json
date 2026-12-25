@@ -1,0 +1,19 @@
+{
+    "version":  "1.12.0",
+    "notes":  "Vérification automatique des mises à jour, au démarrage puis toutes les 6 heures\nNouvelle fenêtre de mise à jour, avec téléchargement en arrière-plan",
+    "ypass_windows":  {
+                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-Setup-1.12.0.exe",
+                          "size":  12298516,
+                          "sha256":  "c2cace38a8d08cf023eaf695e95b4a9504a421e4a606451a83e0b75fb6af1e22"
+                      },
+    "ypass_android":  {
+                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-1.12.0.apk",
+                          "size":  29747529,
+                          "sha256":  "870e8fa288edfca06159b569db0a6af21cc6e6f32e1c8e99f3f8d70cf1a4ec74"
+                      },
+    "ypass_android_armv7":  {
+                                "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-1.12.0-armv7.apk",
+                                "size":  25994173,
+                                "sha256":  "cc9e2b25ac05df73f9c85a982851858f10e0989ba50083f52ea88ea760b7854d"
+                            }
+}
