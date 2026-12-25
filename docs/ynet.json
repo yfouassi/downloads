@@ -1,9 +1,9 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 4,
+  "versionName": "1.2.1",
+  "versionCode": 5,
   "url": "https://yfouassi.github.io/apps/ynet/",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ynet-v1.2.0/YNet-v1.2.0.apk",
-  "size": 9519713,
-  "sha256": "b0dd2ff3185e541cf593246e82480c7ce48c85d3aa70a7b8727dc77606bc97f9",
-  "notes": "Les mises à jour se téléchargent et s'installent depuis l'application. Vos données sont conservées."
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ynet-v1.2.1/YNet-v1.2.1.apk",
+  "size": 9520581,
+  "sha256": "2f031fc58fbb97150ede137c3aa9e8e84289347b1bbd9991f6a82564a13bf015",
+  "notes": "Réseau mobile : la 5G est reconnue et chaque SIM a son bloc."
 }
