@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yform-v1.2.1/YForm-v1.2.1.apk",
-  "apkName": "YForm-v1.2.1.apk",
-  "size": 8210007,
-  "sha256": "92065a0b2cfdb98a9eb5cf36861e294bc066fd1db418773ded5b80940561419d",
-  "notes": "- Zoom sur les formulaires PDF : pincez à deux doigts ou utilisez les boutons + / − (jusqu'à 400 %)\n- Le texte saisi s'affiche et s'exporte en noir"
+  "version": "1.2.2",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yform-v1.2.2/YForm-v1.2.2.apk",
+  "apkName": "YForm-v1.2.2.apk",
+  "size": 8226951,
+  "sha256": "9a852fe526fdbe2ce984db60c45bee45055c29741adbc197cdf824cf4d6252b6",
+  "notes": "- Partager, exporter en PDF et imprimer directement depuis la liste des soumissions (menu ⋮) ou depuis une soumission\n- Texte saisi plus grand sur les formulaires PDF, à l'écran et à l'export\n- Le texte saisi grandit avec le zoom"
 }
