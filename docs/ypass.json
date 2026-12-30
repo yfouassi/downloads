@@ -1,19 +1,19 @@
 {
-    "version":  "1.12.0",
-    "notes":  "Vérification automatique des mises à jour, au démarrage puis toutes les 6 heures\nNouvelle fenêtre de mise à jour, avec téléchargement en arrière-plan",
+    "version":  "1.13.0",
+    "notes":  "Historique complet des mots de passe : tous les anciens sont gardés, sans limite\nChamps masqués et code PIN des cartes suivis aussi\nDate, champ et auteur de chaque changement",
     "ypass_windows":  {
-                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-Setup-1.12.0.exe",
-                          "size":  12298516,
-                          "sha256":  "c2cace38a8d08cf023eaf695e95b4a9504a421e4a606451a83e0b75fb6af1e22"
+                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.13.0/YPass-Setup-1.13.0.exe",
+                          "size":  12299584,
+                          "sha256":  "780c7d4ece3769163e708f0a66f14ea9f2e25182c96f1503e10c359af7416aeb"
                       },
     "ypass_android":  {
-                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-1.12.0.apk",
-                          "size":  29747529,
-                          "sha256":  "870e8fa288edfca06159b569db0a6af21cc6e6f32e1c8e99f3f8d70cf1a4ec74"
+                          "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.13.0/YPass-1.13.0.apk",
+                          "size":  29747525,
+                          "sha256":  "e5ab7401badf7f248734110c877456de852cb2e5cec7a9e54536270493601c0c"
                       },
     "ypass_android_armv7":  {
-                                "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.12.0/YPass-1.12.0-armv7.apk",
-                                "size":  25994173,
-                                "sha256":  "cc9e2b25ac05df73f9c85a982851858f10e0989ba50083f52ea88ea760b7854d"
+                                "url":  "https://github.com/yfouassi/downloads/releases/download/ypass-v1.13.0/YPass-1.13.0-armv7.apk",
+                                "size":  25994169,
+                                "sha256":  "defbb9309ed319810d14f253486dd949f8a9577b079f73625f20d1f40a19dc37"
                             }
 }
