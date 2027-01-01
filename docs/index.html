@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Téléchargements — YFouassi</title>
-<meta name="description" content="Télécharger YPass, YLic, Y Serveur, YDep, YForm, YShare, YTask et YNet pour Windows et Android.">
+<meta name="description" content="Télécharger YPass, YLic, Y Serveur, YDep, YForm, YShare, YTask, YNet et YRadio pour Windows et Android.">
 <meta name="theme-color" content="#0D1117">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,6 +39,7 @@
   .file.primary small { color: var(--on-brand); opacity: .8; }
   .file.primary:hover { background: color-mix(in srgb, var(--brand) 88%, white); }
   .file .l { display: flex; align-items: center; gap: 10px; }
+  .file.soon, .file.soon:hover { color: var(--ink-muted); border-color: var(--line); border-style: dashed; }
   .file svg { width: 18px; height: 18px; flex: none; }
 
   .help { margin-top: 40px; display: grid; gap: 16px; }
@@ -78,7 +79,7 @@
     <h1>Installer une application.</h1>
     <p>Choisis l'application, puis le fichier pour ton appareil : l'installeur <span class="mono">.exe</span> pour Windows, l'<span class="mono">.apk</span> pour Android.</p>
     <nav class="jump" aria-label="Applications">
-      <a href="#ypass">YPass</a><a href="#ylic">YLic</a><a href="#yserveur">Y Serveur</a><a href="#ydep">YDep</a><a href="#yform">YForm</a><a href="#yshare">YShare</a><a href="#ytask">YTask</a><a href="#ynet">YNet</a>
+      <a href="#ypass">YPass</a><a href="#ylic">YLic</a><a href="#yserveur">Y Serveur</a><a href="#ydep">YDep</a><a href="#yform">YForm</a><a href="#yshare">YShare</a><a href="#ytask">YTask</a><a href="#ynet">YNet</a><a href="#yradio">YRadio</a>
     </nav>
   </div>
 
@@ -166,6 +167,16 @@
       </div>
       <div class="files">
         <a class="file primary" href="https://github.com/yfouassi/downloads/releases/download/ynet-v1.2.1/YNet-v1.2.1.apk"><span class="l"><svg aria-hidden="true"><use href="#droid"/></svg>Android</span><small>.apk · 9 Mo</small></a>
+      </div>
+    </section>
+
+    <section class="app" id="yradio">
+      <div>
+        <div class="row"><img src="img/yradio.png" alt=""><div><h2>YRadio</h2><div class="meta"><b>v1.0.0</b><span>Android</span></div></div></div>
+        <p>Les radios marocaines en direct : favoris, réveil, minuterie de sommeil et widget. En français, arabe et anglais, sans compte ni publicité.</p>
+      </div>
+      <div class="files">
+        <div class="file soon"><span class="l"><svg aria-hidden="true"><use href="#droid"/></svg>Android</span><small>Bientôt disponible</small></div>
       </div>
     </section>
   </div>
