@@ -1,9 +1,13 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
+  "versionName": "1.2.0",
+  "versionCode": 3,
   "url": "https://yfouassi.github.io/apps/yradio/",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yradio-v1.1.0/YRadio-v1.1.0.apk",
-  "size": 5535075,
-  "sha256": "b737b7ad49c2e861852b6a83e70a163ec4f9b9018df1bfa97e3cbf98422cec65",
-  "notes": "Cinq widgets à transparence réglable et enregistrement des radios."
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yradio-v1.2.0/YRadio-v1.2.0.apk",
+  "size": 5543267,
+  "sha256": "b7f98333a5ad2ed52bf6fe9ae6f506f174e116402c7d0787a70468927f5e1f16",
+  "notes": "Les boutons des widgets sont réparés, et YRadio propose elle-même ses mises à jour.",
+  "notesByLanguage": {
+    "ar": "تم إصلاح أزرار الأدوات، وأصبح YRadio يقترح تحديثاته تلقائيا.",
+    "en": "Widget buttons are fixed, and YRadio now offers its own updates."
+  }
 }
