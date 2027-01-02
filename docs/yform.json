@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yform-v1.2.2/YForm-v1.2.2.apk",
-  "apkName": "YForm-v1.2.2.apk",
-  "size": 8226951,
-  "sha256": "9a852fe526fdbe2ce984db60c45bee45055c29741adbc197cdf824cf4d6252b6",
-  "notes": "- Partager, exporter en PDF et imprimer directement depuis la liste des soumissions (menu ⋮) ou depuis une soumission\n- Texte saisi plus grand sur les formulaires PDF, à l'écran et à l'export\n- Le texte saisi grandit avec le zoom"
+  "version": "1.4.2",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/yform-v1.4.2/YForm-v1.4.2.apk",
+  "apkName": "YForm-v1.4.2.apk",
+  "size": 8243679,
+  "sha256": "a8299a22ef19bad67ee2d416a7ba1d15dc772d2e30fc609869b1df8a36447e85",
+  "notes": "- Nouvelles couleurs Material 3 Expressive, accordées à votre fond d'écran (Android 12+, réglable dans Apparence)\n- Menu de navigation en verre liquide\n- Nouvelle icône\n- Le rouge et le rose laissent place à l'ambre, au bleu et à l'orange\n- Réglages allégés"
 }
