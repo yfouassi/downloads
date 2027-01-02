@@ -1,0 +1,8 @@
+{
+  "version": "2.1.0",
+  "apkUrl": "https://github.com/yfouassi/downloads/releases/download/ynas-v2.1.0/YNas-v2.1.0.apk",
+  "apkName": "YNas-v2.1.0.apk",
+  "size": 14997290,
+  "sha256": "55cc14c13fc2b3c3cc30c2df8d080fcd9fddd72b12b5d4a8447b7edfb8d93a0e",
+  "notes": "- Contrôle complet de TrueNAS et OpenMediaVault : applications, conteneurs, machines virtuelles, stockage, services et réseau\n- Nouvelle interface Material 3 Expressive en verre liquide, nouvelle icône et logo de chaque fabricant\n- Nom à retaper avant chaque action destructrice dans Contrôle\n- Recherche et installation des mises à jour depuis l'application"
+}
